@@ -25,7 +25,7 @@ export const Skills = (props: SkillsProps) => {
             <>
               React・TypeScriptを使用した開発を得意としています。
               <br />
-              SPA開発での管理画面や、SSGを用いたSEO対策など、アプリの環境問わず開発できると自負しております。
+              管理画面などのSPA開発や、SSGを用いたSEO対策に対応できます。
             </>
           }
           skills={[
@@ -43,7 +43,7 @@ export const Skills = (props: SkillsProps) => {
             <>
               フロントエンドがSPAの場合やチャットボットなどさまざまなアプリのバックエンドを構築してきました。
               <br />
-              NestJS,Express,Railsを実務で経験し、高いレベルでの理解があると自負しております。
+              NestJS、Express、Railsを実務で使ってきました。
             </>
           }
           skills={[

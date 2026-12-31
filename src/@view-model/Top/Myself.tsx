@@ -36,7 +36,7 @@ export const Myself = (props: MyselfProps) => {
             </Stack>
           </Stack>
           <Stack sx={{ mt: 4, fontSize: '12px' }}>
-            ソフトウェアエンジニア
+            ゴージャスの開発責任者 / ソフトウェアエンジニア
             <br />
             チームでのものづくりが好き。
             <br />
@@ -53,7 +53,7 @@ export const Myself = (props: MyselfProps) => {
           <Stack gap={1}>
             <Stack direction="row" mt={4} gap={1}>
               <CustomLink
-                href="https://twitter.com/kamite0611"
+                href="https://x.com/kamitezaurus"
                 target="_blank"
                 mode="noStyle"
                 sx={{

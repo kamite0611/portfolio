@@ -1,8 +1,31 @@
+import { ReactNode } from 'react';
+
 import { Stack } from '@mui/material';
 
 type CarrierProps = {};
 
-const carriers = {
+type Work = {
+  date?: string;
+  title: string;
+  comment: ReactNode;
+};
+
+const carriers: Record<string, Work[]> = {
+  // 数字のキーは古い順に並び、「現在」は必ずその後（画面では一番上）に来る
+  現在: [
+    {
+      title: '審査制マッチングアプリ ゴージャス',
+      comment: (
+        <>
+          役割: 開発責任者
+          <br />
+          言語: Next.js / React Native / NestJS / GraphQL / GCP
+          <br />
+          2024年の「富裕層向けマッチングアプリの開発」と同じサービス
+        </>
+      ),
+    },
+  ],
   '2025': [
     {
       date: '2025/9 ~ 2026/1',
@@ -72,6 +95,8 @@ export const Carrier = (props: CarrierProps) => {
           <Stack key={year} direction="row">
             <Stack
               sx={{
+                width: '44px',
+                flexShrink: 0,
                 fontSize: '18px',
                 lineHeight: '26px',
                 fontWeight: 'bold',
@@ -120,14 +145,16 @@ export const Carrier = (props: CarrierProps) => {
                   >
                     {work.title}
                   </Stack>
-                  <Stack
-                    sx={{
-                      color: '#b9b9b9',
-                      fontSize: '10px',
-                    }}
-                  >
-                    {work.date}
-                  </Stack>
+                  {work.date && (
+                    <Stack
+                      sx={{
+                        color: '#b9b9b9',
+                        fontSize: '10px',
+                      }}
+                    >
+                      {work.date}
+                    </Stack>
+                  )}
                   <Stack mt="2px" sx={{ fontSize: '11px' }}>
                     {work.comment}
                   </Stack>
