@@ -10,6 +10,8 @@ const nextConfig = {
   },
   reactStrictMode: false,
   output: 'export',
+  // サイトの公開を終了したため、*.closed.tsx のページだけをビルドする
+  pageExtensions: ['closed.tsx'],
   images: {
     unoptimized: true,
   },
